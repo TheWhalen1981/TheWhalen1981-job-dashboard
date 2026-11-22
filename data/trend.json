@@ -570,6 +570,42 @@
   "heard": 12
  },
  {
+  "date": "Nov 16",
+  "level": "All",
+  "applied": 36,
+  "heard": 12
+ },
+ {
+  "date": "Nov 17",
+  "level": "All",
+  "applied": 36,
+  "heard": 12
+ },
+ {
+  "date": "Nov 18",
+  "level": "All",
+  "applied": 36,
+  "heard": 12
+ },
+ {
+  "date": "Nov 19",
+  "level": "All",
+  "applied": 36,
+  "heard": 12
+ },
+ {
+  "date": "Nov 20",
+  "level": "All",
+  "applied": 38,
+  "heard": 12
+ },
+ {
+  "date": "Nov 21",
+  "level": "All",
+  "applied": 38,
+  "heard": 12
+ },
+ {
   "date": "Aug 13",
   "level": "Director & above",
   "applied": 1,
@@ -1140,6 +1176,42 @@
   "heard": 4
  },
  {
+  "date": "Nov 16",
+  "level": "Director & above",
+  "applied": 16,
+  "heard": 4
+ },
+ {
+  "date": "Nov 17",
+  "level": "Director & above",
+  "applied": 16,
+  "heard": 4
+ },
+ {
+  "date": "Nov 18",
+  "level": "Director & above",
+  "applied": 16,
+  "heard": 4
+ },
+ {
+  "date": "Nov 19",
+  "level": "Director & above",
+  "applied": 16,
+  "heard": 4
+ },
+ {
+  "date": "Nov 20",
+  "level": "Director & above",
+  "applied": 18,
+  "heard": 4
+ },
+ {
+  "date": "Nov 21",
+  "level": "Director & above",
+  "applied": 18,
+  "heard": 4
+ },
+ {
   "date": "Aug 13",
   "level": "Manager & IC",
   "applied": 0,
@@ -1705,6 +1777,42 @@
  },
  {
   "date": "Nov 15",
+  "level": "Manager & IC",
+  "applied": 20,
+  "heard": 8
+ },
+ {
+  "date": "Nov 16",
+  "level": "Manager & IC",
+  "applied": 20,
+  "heard": 8
+ },
+ {
+  "date": "Nov 17",
+  "level": "Manager & IC",
+  "applied": 20,
+  "heard": 8
+ },
+ {
+  "date": "Nov 18",
+  "level": "Manager & IC",
+  "applied": 20,
+  "heard": 8
+ },
+ {
+  "date": "Nov 19",
+  "level": "Manager & IC",
+  "applied": 20,
+  "heard": 8
+ },
+ {
+  "date": "Nov 20",
+  "level": "Manager & IC",
+  "applied": 20,
+  "heard": 8
+ },
+ {
+  "date": "Nov 21",
   "level": "Manager & IC",
   "applied": 20,
   "heard": 8
