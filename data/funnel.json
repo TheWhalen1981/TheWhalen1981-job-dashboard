@@ -2,17 +2,17 @@
  {
   "level": "All",
   "stage": "Applied",
-  "value": 40
+  "value": 43
  },
  {
   "level": "All",
   "stage": "Responded",
-  "value": 14
+  "value": 13
  },
  {
   "level": "All",
   "stage": "Interview",
-  "value": 3
+  "value": 2
  },
  {
   "level": "All",
@@ -22,7 +22,7 @@
  {
   "level": "Director & above",
   "stage": "Applied",
-  "value": 19
+  "value": 21
  },
  {
   "level": "Director & above",
@@ -42,17 +42,17 @@
  {
   "level": "Manager & IC",
   "stage": "Applied",
-  "value": 21
+  "value": 22
  },
  {
   "level": "Manager & IC",
   "stage": "Responded",
-  "value": 9
+  "value": 8
  },
  {
   "level": "Manager & IC",
   "stage": "Interview",
-  "value": 3
+  "value": 2
  },
  {
   "level": "Manager & IC",
