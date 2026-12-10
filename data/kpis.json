@@ -3,7 +3,7 @@
   "metric": "apps",
   "level": "All",
   "label": "Applications submitted",
-  "value": 43,
+  "value": 46,
   "format": "integer",
   "delta": -0.5,
   "delta_label": "dated apps, last 4 wks vs prior 4",
@@ -15,7 +15,7 @@
    0,
    5,
    2,
-   3,
+   4,
    1,
    1,
    3,
@@ -24,7 +24,8 @@
    2,
    2,
    2,
-   1
+   2,
+   2
   ],
   "good_when": "up"
  },
@@ -32,7 +33,7 @@
   "metric": "response",
   "level": "All",
   "label": "Response rate",
-  "value": 0.302,
+  "value": 0.304,
   "format": "percent",
   "good_when": "up"
  },
@@ -40,7 +41,7 @@
   "metric": "live",
   "level": "All",
   "label": "Live interview processes",
-  "value": 2,
+  "value": 3,
   "format": "integer",
   "good_when": "up"
  },
@@ -56,9 +57,9 @@
   "metric": "apps",
   "level": "Director & above",
   "label": "Applications submitted",
-  "value": 21,
+  "value": 22,
   "format": "integer",
-  "delta": -0.429,
+  "delta": -0.286,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
@@ -77,7 +78,8 @@
    0,
    2,
    1,
-   1
+   2,
+   0
   ],
   "good_when": "up"
  },
@@ -85,7 +87,7 @@
   "metric": "response",
   "level": "Director & above",
   "label": "Response rate",
-  "value": 0.238,
+  "value": 0.273,
   "format": "percent",
   "good_when": "up"
  },
@@ -93,7 +95,7 @@
   "metric": "live",
   "level": "Director & above",
   "label": "Live interview processes",
-  "value": 0,
+  "value": 1,
   "format": "integer",
   "good_when": "up"
  },
@@ -109,9 +111,9 @@
   "metric": "apps",
   "level": "Manager & IC",
   "label": "Applications submitted",
-  "value": 22,
+  "value": 24,
   "format": "integer",
-  "delta": -0.571,
+  "delta": -0.667,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    0,
@@ -121,7 +123,7 @@
    0,
    3,
    1,
-   3,
+   4,
    1,
    0,
    1,
@@ -130,7 +132,8 @@
    2,
    0,
    1,
-   0
+   0,
+   2
   ],
   "good_when": "up"
  },
@@ -138,7 +141,7 @@
   "metric": "response",
   "level": "Manager & IC",
   "label": "Response rate",
-  "value": 0.364,
+  "value": 0.333,
   "format": "percent",
   "good_when": "up"
  },

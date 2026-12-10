@@ -1,8 +1,8 @@
 {
-  "title": "2 live interviews in progress; 13 employers have responded out of 43 applications.",
+  "title": "3 live interviews in progress; 14 employers have responded out of 46 applications.",
   "eyebrow": "Bradley Whalen \u00b7 Job search pipeline \u00b7 Aug\u2013Dec 2026",
   "subtitle": "Every application in the tracker, from first submission on Aug 13 to today. Use the level tabs to compare Director-and-above roles with Manager and IC roles; hover any dot for the role. Status is the source of truth for all pipeline counts.",
-  "data_as_of": "2026-12-04T01:35:23Z",
+  "data_as_of": "2026-12-10T01:38:54Z",
   "theme": "editorial",
   "refresh": {
     "mode": "refresh",
@@ -11,11 +11,11 @@
   "sources": [
     {
       "id": "tracker",
-      "label": "Bradley_Whalen_Job_Tracker.xlsx \u00b7 sheet \u201cJob Applications\u201d (Status format, updated Dec 2, 2026)"
+      "label": "Bradley_Whalen_Job_Tracker.xlsx \u00b7 sheet \u201cJob Applications\u201d (Status format, updated Dec 9, 2026)"
     }
   ],
   "asks": [
-    "Live, shareable dashboard built from Bradley_Whalen_Job_Tracker.xlsx (latest version, 43 applications)",
+    "Live, shareable dashboard built from Bradley_Whalen_Job_Tracker.xlsx (latest version, 46 applications)",
     "Interactive charts and KPIs",
     "Kept current on a schedule: re-read the tracker file daily, never modify the xlsx",
     "Green rows (active interviews) shown as live processes",
@@ -109,8 +109,8 @@
       "type": "area",
       "span": 8,
       "title": "Applications and responses, cumulative",
-      "subtitle": "Daily running total by submission date \u00b7 41 applications with exact dates (Volta and Tektronix list only a month and are left out of the trend line)",
-      "insight": "The Sep 17 batch did the work: 4 of those 4 applications drew a response. 30\u00a0% overall response rate (13 of 43).",
+      "subtitle": "Daily running total by submission date \u00b7 45 applications with exact dates (Volta and Tektronix list only a month and are left out of the trend line)",
+      "insight": "The Sep 17 batch did the work: 4 of those 4 applications drew a response. 30\u00a0% overall response rate (14 of 46).",
       "data": "trend",
       "x": "date",
       "series": [
@@ -139,8 +139,8 @@
       "type": "funnel",
       "span": 4,
       "title": "From application to offer",
-      "subtitle": "All 43 applications \u00b7 Responded = Interview + Closed + Accepted Offer",
-      "insight": "13 employers replied out of 43 \u2014 all 2 interview processes are still open.",
+      "subtitle": "All 46 applications \u00b7 Responded = Interview + Closed + Accepted Offer",
+      "insight": "14 employers replied out of 46 \u2014 all 3 interview processes are still open.",
       "data": "funnel",
       "category": "stage",
       "value": "value",
@@ -153,7 +153,7 @@
       "span": 7,
       "title": "How long each application has been out",
       "subtitle": "Days since submission, one dot per dated application \u00b7 colour = current status",
-      "insight": "20 No Response applications are 30+ days old; the oldest, SiTime, is at 112 days.",
+      "insight": "20 No Response applications are 30+ days old; the oldest, SiTime, is at 118 days.",
       "data": "waiting",
       "category": "label",
       "value": "days",
@@ -180,7 +180,7 @@
       "span": 5,
       "title": "Every application, by month submitted",
       "subtitle": "One dot per application \u00b7 Tektronix (\u201cAug\u2013Sep\u201d) placed in Aug, its earliest month",
-      "insight": "Sep converted best: 1 of its applications reached interviews.",
+      "insight": "Interviews came from Sep, Nov and Dec (1 application each).",
       "data": "applications",
       "category": "label",
       "group": "month",
@@ -205,8 +205,8 @@
       "type": "table",
       "span": 12,
       "title": "The full pipeline",
-      "subtitle": "All 43 applications \u00b7 Status is the source of truth \u00b7 pay copied where posted",
-      "insight": "HP, Lithos AI are the 2 live interviews; 11 roles closed.",
+      "subtitle": "All 46 applications \u00b7 Status is the source of truth \u00b7 pay copied where posted",
+      "insight": "HP, Lithos AI, FMX are the 3 live interviews; 11 roles closed.",
       "data": "applications",
       "columns": [
         {

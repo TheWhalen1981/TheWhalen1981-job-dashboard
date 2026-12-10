@@ -296,386 +296,422 @@
  {
   "date": "Oct 1",
   "level": "All",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Oct 2",
   "level": "All",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Oct 3",
   "level": "All",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Oct 4",
   "level": "All",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Oct 5",
   "level": "All",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Oct 6",
   "level": "All",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Oct 7",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 8",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 9",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 10",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 11",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 12",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 13",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 14",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 15",
   "level": "All",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Oct 16",
   "level": "All",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Oct 17",
   "level": "All",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Oct 18",
   "level": "All",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Oct 19",
   "level": "All",
-  "applied": 22,
-  "heard": 7
+  "applied": 23,
+  "heard": 8
  },
  {
   "date": "Oct 20",
   "level": "All",
-  "applied": 22,
-  "heard": 7
+  "applied": 23,
+  "heard": 8
  },
  {
   "date": "Oct 21",
   "level": "All",
-  "applied": 23,
-  "heard": 7
+  "applied": 24,
+  "heard": 8
  },
  {
   "date": "Oct 22",
   "level": "All",
-  "applied": 23,
-  "heard": 7
+  "applied": 24,
+  "heard": 8
  },
  {
   "date": "Oct 23",
   "level": "All",
-  "applied": 24,
-  "heard": 7
+  "applied": 25,
+  "heard": 8
  },
  {
   "date": "Oct 24",
   "level": "All",
-  "applied": 24,
-  "heard": 7
+  "applied": 25,
+  "heard": 8
  },
  {
   "date": "Oct 25",
   "level": "All",
-  "applied": 24,
-  "heard": 7
+  "applied": 25,
+  "heard": 8
  },
  {
   "date": "Oct 26",
   "level": "All",
-  "applied": 26,
-  "heard": 8
+  "applied": 27,
+  "heard": 9
  },
  {
   "date": "Oct 27",
   "level": "All",
-  "applied": 28,
-  "heard": 8
+  "applied": 29,
+  "heard": 9
  },
  {
   "date": "Oct 28",
   "level": "All",
-  "applied": 30,
-  "heard": 10
+  "applied": 31,
+  "heard": 11
  },
  {
   "date": "Oct 29",
   "level": "All",
-  "applied": 31,
-  "heard": 10
+  "applied": 32,
+  "heard": 11
  },
  {
   "date": "Oct 30",
   "level": "All",
-  "applied": 31,
-  "heard": 10
+  "applied": 32,
+  "heard": 11
  },
  {
   "date": "Oct 31",
   "level": "All",
-  "applied": 31,
-  "heard": 10
+  "applied": 32,
+  "heard": 11
  },
  {
   "date": "Nov 1",
   "level": "All",
-  "applied": 31,
-  "heard": 10
+  "applied": 32,
+  "heard": 11
  },
  {
   "date": "Nov 2",
   "level": "All",
-  "applied": 32,
-  "heard": 10
+  "applied": 33,
+  "heard": 11
  },
  {
   "date": "Nov 3",
   "level": "All",
-  "applied": 32,
-  "heard": 10
+  "applied": 33,
+  "heard": 11
  },
  {
   "date": "Nov 4",
   "level": "All",
-  "applied": 34,
-  "heard": 10
+  "applied": 35,
+  "heard": 11
  },
  {
   "date": "Nov 5",
   "level": "All",
-  "applied": 34,
-  "heard": 10
+  "applied": 35,
+  "heard": 11
  },
  {
   "date": "Nov 6",
   "level": "All",
-  "applied": 34,
-  "heard": 10
+  "applied": 35,
+  "heard": 11
  },
  {
   "date": "Nov 7",
   "level": "All",
-  "applied": 34,
-  "heard": 10
+  "applied": 35,
+  "heard": 11
  },
  {
   "date": "Nov 8",
   "level": "All",
-  "applied": 34,
-  "heard": 10
+  "applied": 35,
+  "heard": 11
  },
  {
   "date": "Nov 9",
   "level": "All",
-  "applied": 35,
-  "heard": 11
+  "applied": 36,
+  "heard": 12
  },
  {
   "date": "Nov 10",
   "level": "All",
-  "applied": 35,
-  "heard": 11
+  "applied": 36,
+  "heard": 12
  },
  {
   "date": "Nov 11",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 12",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 13",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 14",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 15",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 16",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 17",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 18",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 19",
   "level": "All",
-  "applied": 36,
-  "heard": 11
+  "applied": 37,
+  "heard": 12
  },
  {
   "date": "Nov 20",
   "level": "All",
-  "applied": 38,
-  "heard": 11
+  "applied": 39,
+  "heard": 12
  },
  {
   "date": "Nov 21",
   "level": "All",
-  "applied": 38,
-  "heard": 11
+  "applied": 39,
+  "heard": 12
  },
  {
   "date": "Nov 22",
   "level": "All",
-  "applied": 38,
-  "heard": 11
+  "applied": 39,
+  "heard": 12
  },
  {
   "date": "Nov 23",
   "level": "All",
-  "applied": 39,
-  "heard": 11
+  "applied": 40,
+  "heard": 12
  },
  {
   "date": "Nov 24",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Nov 25",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Nov 26",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Nov 27",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Nov 28",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Nov 29",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Nov 30",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Dec 1",
   "level": "All",
-  "applied": 40,
-  "heard": 11
+  "applied": 41,
+  "heard": 12
  },
  {
   "date": "Dec 2",
   "level": "All",
-  "applied": 41,
-  "heard": 11
+  "applied": 42,
+  "heard": 12
  },
  {
   "date": "Dec 3",
   "level": "All",
-  "applied": 41,
-  "heard": 11
+  "applied": 43,
+  "heard": 13
+ },
+ {
+  "date": "Dec 4",
+  "level": "All",
+  "applied": 43,
+  "heard": 13
+ },
+ {
+  "date": "Dec 5",
+  "level": "All",
+  "applied": 43,
+  "heard": 13
+ },
+ {
+  "date": "Dec 6",
+  "level": "All",
+  "applied": 43,
+  "heard": 13
+ },
+ {
+  "date": "Dec 7",
+  "level": "All",
+  "applied": 43,
+  "heard": 13
+ },
+ {
+  "date": "Dec 8",
+  "level": "All",
+  "applied": 44,
+  "heard": 13
+ },
+ {
+  "date": "Dec 9",
+  "level": "All",
+  "applied": 45,
+  "heard": 13
  },
  {
   "date": "Aug 13",
@@ -1352,8 +1388,44 @@
  {
   "date": "Dec 3",
   "level": "Director & above",
-  "applied": 20,
-  "heard": 4
+  "applied": 21,
+  "heard": 5
+ },
+ {
+  "date": "Dec 4",
+  "level": "Director & above",
+  "applied": 21,
+  "heard": 5
+ },
+ {
+  "date": "Dec 5",
+  "level": "Director & above",
+  "applied": 21,
+  "heard": 5
+ },
+ {
+  "date": "Dec 6",
+  "level": "Director & above",
+  "applied": 21,
+  "heard": 5
+ },
+ {
+  "date": "Dec 7",
+  "level": "Director & above",
+  "applied": 21,
+  "heard": 5
+ },
+ {
+  "date": "Dec 8",
+  "level": "Director & above",
+  "applied": 21,
+  "heard": 5
+ },
+ {
+  "date": "Dec 9",
+  "level": "Director & above",
+  "applied": 21,
+  "heard": 5
  },
  {
   "date": "Aug 13",
@@ -1652,385 +1724,421 @@
  {
   "date": "Oct 1",
   "level": "Manager & IC",
-  "applied": 10,
-  "heard": 4
+  "applied": 11,
+  "heard": 5
  },
  {
   "date": "Oct 2",
   "level": "Manager & IC",
-  "applied": 10,
-  "heard": 4
+  "applied": 11,
+  "heard": 5
  },
  {
   "date": "Oct 3",
   "level": "Manager & IC",
-  "applied": 10,
-  "heard": 4
+  "applied": 11,
+  "heard": 5
  },
  {
   "date": "Oct 4",
   "level": "Manager & IC",
-  "applied": 10,
-  "heard": 4
+  "applied": 11,
+  "heard": 5
  },
  {
   "date": "Oct 5",
   "level": "Manager & IC",
-  "applied": 10,
-  "heard": 4
+  "applied": 11,
+  "heard": 5
  },
  {
   "date": "Oct 6",
   "level": "Manager & IC",
-  "applied": 10,
-  "heard": 4
+  "applied": 11,
+  "heard": 5
  },
  {
   "date": "Oct 7",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 8",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 9",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 10",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 11",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 12",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 13",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 14",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 15",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 16",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 17",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 18",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 19",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 20",
   "level": "Manager & IC",
-  "applied": 11,
-  "heard": 4
+  "applied": 12,
+  "heard": 5
  },
  {
   "date": "Oct 21",
   "level": "Manager & IC",
-  "applied": 12,
-  "heard": 4
+  "applied": 13,
+  "heard": 5
  },
  {
   "date": "Oct 22",
   "level": "Manager & IC",
-  "applied": 12,
-  "heard": 4
+  "applied": 13,
+  "heard": 5
  },
  {
   "date": "Oct 23",
   "level": "Manager & IC",
-  "applied": 12,
-  "heard": 4
+  "applied": 13,
+  "heard": 5
  },
  {
   "date": "Oct 24",
   "level": "Manager & IC",
-  "applied": 12,
-  "heard": 4
+  "applied": 13,
+  "heard": 5
  },
  {
   "date": "Oct 25",
   "level": "Manager & IC",
-  "applied": 12,
-  "heard": 4
+  "applied": 13,
+  "heard": 5
  },
  {
   "date": "Oct 26",
   "level": "Manager & IC",
-  "applied": 13,
-  "heard": 4
+  "applied": 14,
+  "heard": 5
  },
  {
   "date": "Oct 27",
   "level": "Manager & IC",
-  "applied": 13,
-  "heard": 4
+  "applied": 14,
+  "heard": 5
  },
  {
   "date": "Oct 28",
   "level": "Manager & IC",
-  "applied": 15,
-  "heard": 6
+  "applied": 16,
+  "heard": 7
  },
  {
   "date": "Oct 29",
   "level": "Manager & IC",
-  "applied": 15,
-  "heard": 6
+  "applied": 16,
+  "heard": 7
  },
  {
   "date": "Oct 30",
   "level": "Manager & IC",
-  "applied": 15,
-  "heard": 6
+  "applied": 16,
+  "heard": 7
  },
  {
   "date": "Oct 31",
   "level": "Manager & IC",
-  "applied": 15,
-  "heard": 6
+  "applied": 16,
+  "heard": 7
  },
  {
   "date": "Nov 1",
   "level": "Manager & IC",
-  "applied": 15,
-  "heard": 6
+  "applied": 16,
+  "heard": 7
  },
  {
   "date": "Nov 2",
   "level": "Manager & IC",
-  "applied": 16,
-  "heard": 6
+  "applied": 17,
+  "heard": 7
  },
  {
   "date": "Nov 3",
   "level": "Manager & IC",
-  "applied": 16,
-  "heard": 6
+  "applied": 17,
+  "heard": 7
  },
  {
   "date": "Nov 4",
   "level": "Manager & IC",
-  "applied": 18,
-  "heard": 6
+  "applied": 19,
+  "heard": 7
  },
  {
   "date": "Nov 5",
   "level": "Manager & IC",
-  "applied": 18,
-  "heard": 6
+  "applied": 19,
+  "heard": 7
  },
  {
   "date": "Nov 6",
   "level": "Manager & IC",
-  "applied": 18,
-  "heard": 6
+  "applied": 19,
+  "heard": 7
  },
  {
   "date": "Nov 7",
   "level": "Manager & IC",
-  "applied": 18,
-  "heard": 6
+  "applied": 19,
+  "heard": 7
  },
  {
   "date": "Nov 8",
   "level": "Manager & IC",
-  "applied": 18,
-  "heard": 6
+  "applied": 19,
+  "heard": 7
  },
  {
   "date": "Nov 9",
   "level": "Manager & IC",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Nov 10",
   "level": "Manager & IC",
-  "applied": 19,
-  "heard": 7
+  "applied": 20,
+  "heard": 8
  },
  {
   "date": "Nov 11",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 12",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 13",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 14",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 15",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 16",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 17",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 18",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 19",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 20",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 21",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 22",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 23",
   "level": "Manager & IC",
-  "applied": 20,
-  "heard": 7
+  "applied": 21,
+  "heard": 8
  },
  {
   "date": "Nov 24",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Nov 25",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Nov 26",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Nov 27",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Nov 28",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Nov 29",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Nov 30",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Dec 1",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Dec 2",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
  },
  {
   "date": "Dec 3",
   "level": "Manager & IC",
-  "applied": 21,
-  "heard": 7
+  "applied": 22,
+  "heard": 8
+ },
+ {
+  "date": "Dec 4",
+  "level": "Manager & IC",
+  "applied": 22,
+  "heard": 8
+ },
+ {
+  "date": "Dec 5",
+  "level": "Manager & IC",
+  "applied": 22,
+  "heard": 8
+ },
+ {
+  "date": "Dec 6",
+  "level": "Manager & IC",
+  "applied": 22,
+  "heard": 8
+ },
+ {
+  "date": "Dec 7",
+  "level": "Manager & IC",
+  "applied": 22,
+  "heard": 8
+ },
+ {
+  "date": "Dec 8",
+  "level": "Manager & IC",
+  "applied": 23,
+  "heard": 8
+ },
+ {
+  "date": "Dec 9",
+  "level": "Manager & IC",
+  "applied": 24,
+  "heard": 8
  }
 ]
