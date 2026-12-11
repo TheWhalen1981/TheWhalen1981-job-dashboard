@@ -714,6 +714,12 @@
   "heard": 13
  },
  {
+  "date": "Dec 10",
+  "level": "All",
+  "applied": 48,
+  "heard": 13
+ },
+ {
   "date": "Aug 13",
   "level": "Director & above",
   "applied": 1,
@@ -1428,6 +1434,12 @@
   "heard": 5
  },
  {
+  "date": "Dec 10",
+  "level": "Director & above",
+  "applied": 22,
+  "heard": 5
+ },
+ {
   "date": "Aug 13",
   "level": "Manager & IC",
   "applied": 0,
@@ -2139,6 +2151,12 @@
   "date": "Dec 9",
   "level": "Manager & IC",
   "applied": 24,
+  "heard": 8
+ },
+ {
+  "date": "Dec 10",
+  "level": "Manager & IC",
+  "applied": 26,
   "heard": 8
  }
 ]
