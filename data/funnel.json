@@ -7,17 +7,17 @@
  {
   "level": "All",
   "stage": "Responded",
-  "value": 14
+  "value": 13
  },
  {
   "level": "All",
   "stage": "Interview",
-  "value": 3
+  "value": 2
  },
  {
   "level": "All",
   "stage": "Accepted Offer",
-  "value": 1
+  "value": 0
  },
  {
   "level": "Director & above",
@@ -27,17 +27,17 @@
  {
   "level": "Director & above",
   "stage": "Responded",
-  "value": 6
+  "value": 5
  },
  {
   "level": "Director & above",
   "stage": "Interview",
-  "value": 1
+  "value": 0
  },
  {
   "level": "Director & above",
   "stage": "Accepted Offer",
-  "value": 1
+  "value": 0
  },
  {
   "level": "Manager & IC",
