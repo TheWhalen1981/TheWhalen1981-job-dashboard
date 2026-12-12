@@ -5,7 +5,7 @@
   "label": "Applications submitted",
   "value": 49,
   "format": "integer",
-  "delta": -0.312,
+  "delta": -0.267,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
@@ -59,7 +59,7 @@
   "label": "Applications submitted",
   "value": 23,
   "format": "integer",
-  "delta": -0.143,
+  "delta": 0,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
