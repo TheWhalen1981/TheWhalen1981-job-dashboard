@@ -5,7 +5,7 @@
   "label": "Applications submitted",
   "value": 49,
   "format": "integer",
-  "delta": -0.267,
+  "delta": -0.214,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
@@ -25,7 +25,8 @@
    2,
    2,
    2,
-   5
+   5,
+   0
   ],
   "good_when": "up"
  },
@@ -59,7 +60,7 @@
   "label": "Applications submitted",
   "value": 23,
   "format": "integer",
-  "delta": 0,
+  "delta": 0.2,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
@@ -79,7 +80,8 @@
    2,
    1,
    2,
-   1
+   1,
+   0
   ],
   "good_when": "up"
  },
@@ -133,7 +135,8 @@
    0,
    1,
    0,
-   4
+   4,
+   0
   ],
   "good_when": "up"
  },
