@@ -1,8 +1,8 @@
 {
-  "title": "2 live interviews in progress; 13 employers have responded out of 49 applications.",
+  "title": "2 live interviews in progress; 13 employers have responded out of 51 applications.",
   "eyebrow": "Bradley Whalen \u00b7 Job search pipeline \u00b7 Aug\u2013Dec 2026",
   "subtitle": "Every application in the tracker, from first submission on Aug 13 to today. Use the level tabs to compare Director-and-above roles with Manager and IC roles; hover any dot for the role. Status is the source of truth for all pipeline counts.",
-  "data_as_of": "2026-12-15T01:30:52Z",
+  "data_as_of": "2026-12-16T01:31:19Z",
   "theme": "editorial",
   "refresh": {
     "mode": "refresh",
@@ -15,7 +15,7 @@
     }
   ],
   "asks": [
-    "Live, shareable dashboard built from Bradley_Whalen_Job_Tracker.xlsx (latest version, 49 applications)",
+    "Live, shareable dashboard built from Bradley_Whalen_Job_Tracker.xlsx (latest version, 51 applications)",
     "Interactive charts and KPIs",
     "Kept current on a schedule: re-read the tracker file daily, never modify the xlsx",
     "Green rows (active interviews) shown as live processes",
@@ -110,7 +110,7 @@
       "span": 8,
       "title": "Applications and responses, cumulative",
       "subtitle": "Daily running total by submission date \u00b7 48 applications with exact dates (Volta and Tektronix list only a month and are left out of the trend line)",
-      "insight": "The Sep 17 batch did the work: 4 of those 4 applications drew a response. 27\u00a0% overall response rate (13 of 49).",
+      "insight": "The Sep 17 batch did the work: 4 of those 4 applications drew a response. 25\u00a0% overall response rate (13 of 51).",
       "data": "trend",
       "x": "date",
       "series": [
@@ -139,8 +139,8 @@
       "type": "funnel",
       "span": 4,
       "title": "From application to offer",
-      "subtitle": "All 49 applications \u00b7 Responded = Interview + Closed + Accepted Offer",
-      "insight": "13 employers replied out of 49 \u2014 all 2 interview processes are still open.",
+      "subtitle": "All 51 applications \u00b7 Responded = Interview + Closed + Accepted Offer",
+      "insight": "13 employers replied out of 51 \u2014 all 2 interview processes are still open.",
       "data": "funnel",
       "category": "stage",
       "value": "value",
@@ -153,7 +153,7 @@
       "span": 7,
       "title": "How long each application has been out",
       "subtitle": "Days since submission, one dot per dated application \u00b7 colour = current status",
-      "insight": "20 No Response applications are 30+ days old; the oldest, SiTime, is at 123 days.",
+      "insight": "20 No Response applications are 30+ days old; the oldest, SiTime, is at 124 days.",
       "data": "waiting",
       "category": "label",
       "value": "days",
@@ -205,7 +205,7 @@
       "type": "table",
       "span": 12,
       "title": "The full pipeline",
-      "subtitle": "All 49 applications \u00b7 Status is the source of truth \u00b7 pay copied where posted",
+      "subtitle": "All 51 applications \u00b7 Status is the source of truth \u00b7 pay copied where posted",
       "insight": "HP, Lithos AI are the 2 live interviews; 11 roles closed.",
       "data": "applications",
       "columns": [
