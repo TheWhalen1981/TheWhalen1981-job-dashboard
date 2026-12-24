@@ -3,11 +3,13 @@
   "metric": "apps",
   "level": "All",
   "label": "Applications submitted",
-  "value": 55,
+  "value": 57,
   "format": "integer",
-  "delta": -0.083,
+  "delta": 0.5,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
+   1,
+   0,
    1,
    0,
    6,
@@ -27,7 +29,7 @@
    3,
    5,
    3,
-   0
+   4
   ],
   "good_when": "up"
  },
@@ -35,7 +37,7 @@
   "metric": "response",
   "level": "All",
   "label": "Response rate",
-  "value": 0.236,
+  "value": 0.298,
   "format": "percent",
   "good_when": "up"
  },
@@ -43,7 +45,7 @@
   "metric": "live",
   "level": "All",
   "label": "Live interview processes",
-  "value": 2,
+  "value": 0,
   "format": "integer",
   "good_when": "up"
  },
@@ -51,7 +53,7 @@
   "metric": "no_response",
   "level": "All",
   "label": "No Response",
-  "value": 20,
+  "value": 21,
   "format": "integer",
   "good_when": "down"
  },
@@ -59,11 +61,13 @@
   "metric": "apps",
   "level": "Director & above",
   "label": "Applications submitted",
-  "value": 27,
+  "value": 29,
   "format": "integer",
-  "delta": 0.25,
+  "delta": 1.25,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
+   1,
+   0,
    1,
    0,
    3,
@@ -83,7 +87,7 @@
    3,
    1,
    1,
-   0
+   4
   ],
   "good_when": "up"
  },
@@ -91,7 +95,7 @@
   "metric": "response",
   "level": "Director & above",
   "label": "Response rate",
-  "value": 0.185,
+  "value": 0.241,
   "format": "percent",
   "good_when": "up"
  },
@@ -107,7 +111,7 @@
   "metric": "no_response",
   "level": "Director & above",
   "label": "No Response",
-  "value": 11,
+  "value": 12,
   "format": "integer",
   "good_when": "down"
  },
@@ -117,9 +121,11 @@
   "label": "Applications submitted",
   "value": 28,
   "format": "integer",
-  "delta": -0.25,
+  "delta": 0,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
+   0,
+   0,
    0,
    0,
    3,
@@ -147,7 +153,7 @@
   "metric": "response",
   "level": "Manager & IC",
   "label": "Response rate",
-  "value": 0.286,
+  "value": 0.357,
   "format": "percent",
   "good_when": "up"
  },
@@ -155,7 +161,7 @@
   "metric": "live",
   "level": "Manager & IC",
   "label": "Live interview processes",
-  "value": 2,
+  "value": 0,
   "format": "integer",
   "good_when": "up"
  },
