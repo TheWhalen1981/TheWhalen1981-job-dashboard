@@ -861,43 +861,49 @@
   "date": "Dec 22",
   "level": "All",
   "applied": 55,
-  "heard": 17
+  "heard": 18
  },
  {
   "date": "Dec 23",
   "level": "All",
   "applied": 57,
-  "heard": 17
+  "heard": 19
  },
  {
   "date": "Dec 24",
   "level": "All",
   "applied": 57,
-  "heard": 17
+  "heard": 19
  },
  {
   "date": "Dec 25",
   "level": "All",
   "applied": 57,
-  "heard": 17
+  "heard": 19
  },
  {
   "date": "Dec 26",
   "level": "All",
   "applied": 57,
-  "heard": 17
+  "heard": 19
  },
  {
   "date": "Dec 27",
   "level": "All",
   "applied": 57,
-  "heard": 17
+  "heard": 19
  },
  {
   "date": "Dec 28",
   "level": "All",
   "applied": 57,
-  "heard": 17
+  "heard": 19
+ },
+ {
+  "date": "Dec 29",
+  "level": "All",
+  "applied": 62,
+  "heard": 19
  },
  {
   "date": "Aug 1",
@@ -1761,43 +1767,49 @@
   "date": "Dec 22",
   "level": "Director & above",
   "applied": 27,
-  "heard": 7
+  "heard": 8
  },
  {
   "date": "Dec 23",
   "level": "Director & above",
   "applied": 29,
-  "heard": 7
+  "heard": 9
  },
  {
   "date": "Dec 24",
   "level": "Director & above",
   "applied": 29,
-  "heard": 7
+  "heard": 9
  },
  {
   "date": "Dec 25",
   "level": "Director & above",
   "applied": 29,
-  "heard": 7
+  "heard": 9
  },
  {
   "date": "Dec 26",
   "level": "Director & above",
   "applied": 29,
-  "heard": 7
+  "heard": 9
  },
  {
   "date": "Dec 27",
   "level": "Director & above",
   "applied": 29,
-  "heard": 7
+  "heard": 9
  },
  {
   "date": "Dec 28",
   "level": "Director & above",
   "applied": 29,
-  "heard": 7
+  "heard": 9
+ },
+ {
+  "date": "Dec 29",
+  "level": "Director & above",
+  "applied": 32,
+  "heard": 9
  },
  {
   "date": "Aug 1",
@@ -2697,6 +2709,12 @@
   "date": "Dec 28",
   "level": "Manager & IC",
   "applied": 28,
+  "heard": 10
+ },
+ {
+  "date": "Dec 29",
+  "level": "Manager & IC",
+  "applied": 30,
   "heard": 10
  }
 ]
