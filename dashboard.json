@@ -1,8 +1,8 @@
 {
-  "title": "0 live interviews in progress; 19 employers have responded out of 62 applications.",
+  "title": "1 live interview in progress; 20 employers have responded out of 66 applications.",
   "eyebrow": "Bradley Whalen \u00b7 Job search pipeline \u00b7 Aug\u2013Dec 2026",
   "subtitle": "Every application in the tracker, from first submission on Aug 13 to today. Use the level tabs to compare Director-and-above roles with Manager and IC roles; hover any dot for the role. Status is the source of truth for all pipeline counts.",
-  "data_as_of": "2026-12-30T01:30:26Z",
+  "data_as_of": "2026-12-31T01:30:27Z",
   "theme": "editorial",
   "refresh": {
     "mode": "refresh",
@@ -11,11 +11,11 @@
   "sources": [
     {
       "id": "tracker",
-      "label": "Bradley_Whalen_Job_Tracker.xlsx \u00b7 sheet \u201cJob Applications\u201d (Status format, updated Dec 29, 2026)"
+      "label": "Bradley_Whalen_Job_Tracker.xlsx \u00b7 sheet \u201cJob Applications\u201d (Status format, updated Dec 30, 2026)"
     }
   ],
   "asks": [
-    "Live, shareable dashboard built from Bradley_Whalen_Job_Tracker.xlsx (latest version, 62 applications)",
+    "Live, shareable dashboard built from Bradley_Whalen_Job_Tracker.xlsx (latest version, 66 applications)",
     "Interactive charts and KPIs",
     "Kept current on a schedule: re-read the tracker file daily, never modify the xlsx",
     "Green rows (active interviews) shown as live processes",
@@ -109,8 +109,8 @@
       "type": "area",
       "span": 8,
       "title": "Applications and responses, cumulative",
-      "subtitle": "Daily running total by submission date \u00b7 62 applications with exact dates",
-      "insight": "The Sep 17 batch did the work: 3 of those 4 applications drew a response. 31\u00a0% overall response rate (19 of 62).",
+      "subtitle": "Daily running total by submission date \u00b7 66 applications with exact dates",
+      "insight": "The Sep 17 batch did the work: 3 of those 4 applications drew a response. 30\u00a0% overall response rate (20 of 66).",
       "data": "trend",
       "x": "date",
       "series": [
@@ -139,8 +139,8 @@
       "type": "funnel",
       "span": 4,
       "title": "From application to offer",
-      "subtitle": "All 62 applications \u00b7 Responded = Interview + Closed + Accepted Offer",
-      "insight": "19 employers replied out of 62.",
+      "subtitle": "All 66 applications \u00b7 Responded = Interview + Closed + Accepted Offer",
+      "insight": "20 employers replied out of 66 \u2014 all 1 interview process are still open.",
       "data": "funnel",
       "category": "stage",
       "value": "value",
@@ -153,7 +153,7 @@
       "span": 7,
       "title": "How long each application has been out",
       "subtitle": "Days since submission, one dot per dated application \u00b7 colour = current status",
-      "insight": "25 No Response applications are 30+ days old; the oldest, SiTime, is at 138 days.",
+      "insight": "25 No Response applications are 30+ days old; the oldest, SiTime, is at 139 days.",
       "data": "waiting",
       "category": "label",
       "value": "days",
@@ -180,7 +180,7 @@
       "span": 5,
       "title": "Every application, by month submitted",
       "subtitle": "One dot per application \u00b7 Tektronix (\u201cAug\u2013Sep\u201d) placed in Aug, its earliest month",
-      "insight": "No interviews yet.",
+      "insight": "Dec converted best: 1 of its applications reached interviews.",
       "data": "applications",
       "category": "label",
       "group": "month",
@@ -207,8 +207,8 @@
       "type": "table",
       "span": 12,
       "title": "The full pipeline",
-      "subtitle": "All 62 applications \u00b7 Status is the source of truth \u00b7 pay copied where posted",
-      "insight": "No live interviews yet.",
+      "subtitle": "All 66 applications \u00b7 Status is the source of truth \u00b7 pay copied where posted",
+      "insight": "Lambda is the 1 live interview; 19 roles closed.",
       "data": "applications",
       "columns": [
         {

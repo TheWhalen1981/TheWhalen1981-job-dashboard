@@ -3,9 +3,9 @@
   "metric": "apps",
   "level": "All",
   "label": "Applications submitted",
-  "value": 62,
+  "value": 66,
   "format": "integer",
-  "delta": 1.5,
+  "delta": 2.286,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
@@ -30,7 +30,7 @@
    5,
    3,
    4,
-   5
+   9
   ],
   "good_when": "up"
  },
@@ -38,7 +38,7 @@
   "metric": "response",
   "level": "All",
   "label": "Response rate",
-  "value": 0.306,
+  "value": 0.303,
   "format": "percent",
   "good_when": "up"
  },
@@ -46,7 +46,7 @@
   "metric": "live",
   "level": "All",
   "label": "Live interview processes",
-  "value": 0,
+  "value": 1,
   "format": "integer",
   "good_when": "up"
  },
@@ -62,9 +62,9 @@
   "metric": "apps",
   "level": "Director & above",
   "label": "Applications submitted",
-  "value": 32,
+  "value": 34,
   "format": "integer",
-  "delta": 3,
+  "delta": 2.25,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    1,
@@ -89,7 +89,7 @@
    1,
    1,
    4,
-   3
+   5
   ],
   "good_when": "up"
  },
@@ -97,7 +97,7 @@
   "metric": "response",
   "level": "Director & above",
   "label": "Response rate",
-  "value": 0.281,
+  "value": 0.265,
   "format": "percent",
   "good_when": "up"
  },
@@ -121,9 +121,9 @@
   "metric": "apps",
   "level": "Manager & IC",
   "label": "Applications submitted",
-  "value": 30,
+  "value": 32,
   "format": "integer",
-  "delta": 0.6,
+  "delta": 2.333,
   "delta_label": "dated apps, last 4 wks vs prior 4",
   "spark": [
    0,
@@ -148,7 +148,7 @@
    4,
    2,
    0,
-   2
+   4
   ],
   "good_when": "up"
  },
@@ -156,7 +156,7 @@
   "metric": "response",
   "level": "Manager & IC",
   "label": "Response rate",
-  "value": 0.333,
+  "value": 0.344,
   "format": "percent",
   "good_when": "up"
  },
@@ -164,7 +164,7 @@
   "metric": "live",
   "level": "Manager & IC",
   "label": "Live interview processes",
-  "value": 0,
+  "value": 1,
   "format": "integer",
   "good_when": "up"
  },
